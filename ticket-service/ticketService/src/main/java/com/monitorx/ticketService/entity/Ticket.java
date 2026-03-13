@@ -4,7 +4,10 @@ import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "tickets")
+@Table(name = "tickets", indexes = {
+        @Index(name = "idx_status", columnList = "status"),
+        @Index(name = "idx_priority", columnList = "priority")
+})
 public class Ticket {
 
     @Id
@@ -20,56 +23,104 @@ public class Ticket {
     @Enumerated(EnumType.STRING)
     private Priority priority;
 
-    private String createdBy;
-    private String assignedTo;
+    private Long createdBy;
+    private Long assignedTo;
 
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
+    
+    private LocalDateTime dueDate;
+    private boolean overdue;
 
-    public Ticket() {
+    private boolean deleted = false; // soft delete
+
+    public Ticket() {}
+
+    // getters and setters
+    // (Generate manually in IDE since no Lombok)
+    
+    public Long getId() {
+		return id;
+	}
+    public void setId(Long id) {
+    			this.id = id;
     }
-
-    public Ticket(Long id, String title, String description,
-                  TicketStatus status, Priority priority,
-                  String createdBy, String assignedTo,
-                  LocalDateTime createdAt, LocalDateTime updatedAt) {
-        this.id = id;
-        this.title = title;
-        this.description = description;
-        this.status = status;
-        this.priority = priority;
-        this.createdBy = createdBy;
-        this.assignedTo = assignedTo;
-        this.createdAt = createdAt;
-        this.updatedAt = updatedAt;
+    public String getTitle() {
+    			return title;
     }
+    
+    public void setTitle(String title) {
+				this.title = title;
+	}
+    public String getDescription() {
+				return description;
+	}
+	public void setDescription(String description) {
+				this.description = description;
+	}
+	public TicketStatus getStatus() {
+				return status;
+	}
+	public void setStatus(TicketStatus status) {
+				this.status = status;
+	}
+	public Priority getPriority() {
+				return priority;
+	}
+	public void setPriority(Priority priority) {
+				this.priority = priority;
+	}
+	public Long getCreatedBy() {
+				return createdBy;
+	}
+	public void setCreatedBy(Long createdBy) {
+				this.createdBy = createdBy;
+	}
+	public Long getAssignedTo() {
+				return assignedTo;
+	}
+	public void setAssignedTo(Long assignedTo) {
+				this.assignedTo = assignedTo;
+	}
+	public LocalDateTime getCreatedAt() {
+				return createdAt;
+	}
+	public void setCreatedAt(LocalDateTime createdAt) {
+				this.createdAt = createdAt;
+	}
+	public LocalDateTime getUpdatedAt() {
+				return updatedAt;
+	}
+	public void setUpdatedAt(LocalDateTime updatedAt) {
+				this.updatedAt = updatedAt;
+	}
+	
+	public boolean isDeleted() {
+		return deleted;
+	}
+	
+	public void setDeleted(boolean deleted) {
+		this.deleted = deleted;
+	}
+	
+	public LocalDateTime getDueDate() {
+		return dueDate;
+	}
+	
+	public void setDueDate(LocalDateTime dueDate) {
+		this.dueDate = dueDate;
+	}
+	
+	public boolean isOverdue() {
+		return overdue;
+	}
+	
+	public void setOverdue(boolean overdue) {
+		this.overdue = overdue;
+	}
+	
 
-    // Getters and Setters
-
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
-
-    public String getTitle() { return title; }
-    public void setTitle(String title) { this.title = title; }
-
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
-
-    public TicketStatus getStatus() { return status; }
-    public void setStatus(TicketStatus status) { this.status = status; }
-
-    public Priority getPriority() { return priority; }
-    public void setPriority(Priority priority) { this.priority = priority; }
-
-    public String getCreatedBy() { return createdBy; }
-    public void setCreatedBy(String createdBy) { this.createdBy = createdBy; }
-
-    public String getAssignedTo() { return assignedTo; }
-    public void setAssignedTo(String assignedTo) { this.assignedTo = assignedTo; }
-
-    public LocalDateTime getCreatedAt() { return createdAt; }
-    public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
-
-    public LocalDateTime getUpdatedAt() { return updatedAt; }
-    public void setUpdatedAt(LocalDateTime updatedAt) { this.updatedAt = updatedAt; }
+	
+	
+	
 }

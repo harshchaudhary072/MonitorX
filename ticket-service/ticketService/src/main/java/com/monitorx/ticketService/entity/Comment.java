@@ -12,20 +12,13 @@ public class Comment {
     private Long id;
 
     private Long ticketId;
-    private String commentText;
-    private String commentedBy;
+    @Column(columnDefinition = "TEXT")
+    private String message;
+    private Long createdBy;
     private LocalDateTime createdAt;
 
     public Comment() {}
 
-    public Comment(Long id, Long ticketId, String commentText,
-                   String commentedBy, LocalDateTime createdAt) {
-        this.id = id;
-        this.ticketId = ticketId;
-        this.commentText = commentText;
-        this.commentedBy = commentedBy;
-        this.createdAt = createdAt;
-    }
 
     // Getters & Setters
 
@@ -35,11 +28,11 @@ public class Comment {
     public Long getTicketId() { return ticketId; }
     public void setTicketId(Long ticketId) { this.ticketId = ticketId; }
 
-    public String getCommentText() { return commentText; }
-    public void setCommentText(String commentText) { this.commentText = commentText; }
-
-    public String getCommentedBy() { return commentedBy; }
-    public void setCommentedBy(String commentedBy) { this.commentedBy = commentedBy; }
+	public String getMessage() { return message; }
+	public void setMessage(String message) { this.message = message; }
+	
+	public Long getCreatedBy() { return createdBy; }
+	public void setCreatedBy(Long createdBy) { this.createdBy = createdBy; }
 
     public LocalDateTime getCreatedAt() { return createdAt; }
     public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }

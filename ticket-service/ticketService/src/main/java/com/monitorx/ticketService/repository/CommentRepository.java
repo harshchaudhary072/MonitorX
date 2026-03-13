@@ -7,6 +7,5 @@ import com.monitorx.ticketService.entity.Comment;
 import java.util.List;
 
 public interface CommentRepository extends JpaRepository<Comment, Long> {
-
     List<Comment> findByTicketId(Long ticketId);
 }

@@ -1,0 +1,5 @@
+package com.monitorx.authService.repository;
+
+public class UserRepository {
+
+}

@@ -1,0 +1,5 @@
+package com.monitorx.authService.entity;
+
+public class RoleType {
+
+}

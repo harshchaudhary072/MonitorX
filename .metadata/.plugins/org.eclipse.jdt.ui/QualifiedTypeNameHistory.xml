@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.monitorx.notificationservice.consumer.TicketEventConsumer"/>
+    <fullyQualifiedTypeName name="org.springframework.stereotype.Service"/>
+    <fullyQualifiedTypeName name="com.monitorx.events.TicketCreatedEvent"/>
+    <fullyQualifiedTypeName name="com.monitorx.events.TicketAssignedEvent"/>
+    <fullyQualifiedTypeName name="com.monitorx.events.TicketStatusChangedEvent"/>
+    <fullyQualifiedTypeName name="com.monitorx.events.CommentAddedEvent"/>
+    <fullyQualifiedTypeName name="org.springframework.cache.annotation.EnableCaching"/>
+</qualifiedTypeNameHistroy>

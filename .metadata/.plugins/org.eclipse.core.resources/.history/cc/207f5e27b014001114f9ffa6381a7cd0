@@ -1,0 +1,19 @@
+package com.monitorx.authService.dto;
+
+import lombok.Data;
+import java.util.Set;
+
+@Data
+public class RegisterRequest {
+    private String email;
+    private String password;
+    private Set<String> roles;
+    
+    
+     public RegisterRequest(String email, String password, Set<String> roles) {
+		this.email = email;
+		this.password = password;
+		this.roles = roles;
+	}
+    
+}

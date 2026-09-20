@@ -1,0 +1,56 @@
+{
+  "conversationId": "ee2229dc-e201-4e84-9575-1f6ef1da9cc8",
+  "title": "explain pom .xml dependencies",
+  "requesterUsername": "harshchaudhary072",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "explain pom .xml dependencies"
+      },
+      "currentDocument": {
+        "uri": "/MonitorX-Gateway/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "02ab1ee1-be6d-4be6-a772-0d28c0455def",
+      "role": "user",
+      "timestamp": "2026-07-07T08:30:56.451595300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "GPT-5 mini",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "1f73ae03-2961-4b3a-983f-8c4262481f48",
+      "role": "copilot",
+      "timestamp": "2026-07-07T08:30:59.760926Z"
+    }
+  ],
+  "creationDate": "2026-07-07T08:30:56.312012400Z",
+  "lastMessageDate": "2026-07-07T08:31:09.661712600Z"
+}

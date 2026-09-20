@@ -1,0 +1,7 @@
+package com.monitorx.authService.entity;
+
+public enum RoleType {
+    USER,
+    ADMIN,
+    SUPPORT
+}

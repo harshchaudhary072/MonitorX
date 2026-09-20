@@ -2,6 +2,13 @@ version: '3'
 
 services:
 
+  mailpit:
+    image: axllent/mailpit:v1.31.1
+    container_name: mailpit
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
   zookeeper:
     image: confluentinc/cp-zookeeper:7.5.0
     container_name: zookeeper

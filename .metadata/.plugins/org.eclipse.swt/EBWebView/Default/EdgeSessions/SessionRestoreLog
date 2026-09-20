@@ -1,0 +1,19 @@
+{"logTime": "0707/081456", "session": "START"}
+{"logTime": "0707/081609", "session": "END"}
+{"logTime": "0707/081650", "session": "START"}
+{"logTime": "0830/043915", "session": "START"}
+{"logTime": "0830/045610", "session": "END"}
+{"logTime": "0830/050935", "session": "START"}
+{"logTime": "0830/052051", "session": "END"}
+{"logTime": "0830/054024", "session": "START"}
+{"logTime": "0830/055354", "session": "END"}
+{"logTime": "0830/055532", "session": "START"}
+{"logTime": "0830/160652", "session": "START"}
+{"logTime": "0830/162006", "session": "END"}
+{"logTime": "0830/162349", "session": "START"}
+{"logTime": "0830/171146", "session": "END"}
+{"logTime": "0830/171824", "session": "START"}
+{"logTime": "0919/084047", "session": "START"}
+{"logTime": "0919/084047", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "0920/073114", "session": "START"}
+{"logTime": "0920/073114", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}

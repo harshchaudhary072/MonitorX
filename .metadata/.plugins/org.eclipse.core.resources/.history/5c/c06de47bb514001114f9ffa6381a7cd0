@@ -1,0 +1,12 @@
+package com.monitorx.authService.repository;
+
+import java.util.Optional;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.monitorx.authService.entity.Role;
+import com.monitorx.authService.entity.RoleType;
+
+public interface RoleRepository extends JpaRepository<Role, Long> {
+	Optional<Role> findByName(RoleType name);
+
+}

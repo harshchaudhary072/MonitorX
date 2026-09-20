@@ -1,0 +1,5 @@
+package com.monitorx.authservice.controller;
+
+public class AdminController {
+
+}

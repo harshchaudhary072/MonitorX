@@ -1,0 +1,25 @@
+spring.config.import: "optional:file:../.monitorx-local.properties,optional:file:./.monitorx-local.properties"
+jwt.secret: ${MONITORX_JWT_SECRET}
+
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ai_auth_db
+    username: auth_user
+    password: Auth@1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+jwt:
+  private-key-path: classpath:keys/private.pem
+  public-key-path: classpath:keys/public.pem
+  expiration: 3600000
+notifications.service-token: ${MONITORX_NOTIFICATION_TOKEN}

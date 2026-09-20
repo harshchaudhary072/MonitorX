@@ -1,0 +1,5 @@
+package com.monitorx.authService.security;
+
+public class CustomUserDetailsService {
+
+}

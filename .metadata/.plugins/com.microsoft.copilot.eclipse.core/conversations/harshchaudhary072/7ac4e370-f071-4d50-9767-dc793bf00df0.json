@@ -1,0 +1,221 @@
+{
+  "conversationId": "7ac4e370-f071-4d50-9767-dc793bf00df0",
+  "title": "hi!",
+  "requesterUsername": "harshchaudhary072",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "hi!"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "8379a927-3e98-44ee-812b-ff0b15964f4e",
+      "role": "user",
+      "timestamp": "2026-08-30T04:56:55.463824300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Haiku 4.5",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "511f2cb2-fd33-46d7-84ba-efc35b11a212",
+      "role": "copilot",
+      "timestamp": "2026-08-30T04:57:00.106794900Z"
+    },
+    {
+      "message": {
+        "text": "hi"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "cac105d5-ee74-4c68-812c-4823df204102",
+      "role": "user",
+      "timestamp": "2026-08-30T04:57:14.187873200Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Haiku 4.5",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "c43ad725-56c1-46ef-8179-48b2cf731322",
+      "role": "copilot",
+      "timestamp": "2026-08-30T04:57:14.226321600Z"
+    },
+    {
+      "message": {
+        "text": "hi"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "GPT-5.2 Codex",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "7b76de1f-2836-4233-bc7e-98752ba90138",
+      "role": "user",
+      "timestamp": "2026-08-30T05:02:45.868460900Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Sorry, an error occurred while generating a response. Details: unhandled status from server: 404 {\n    \"error\": {\n        \"message\": \"The model `gpt-5.2-codex` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n ... Read more from logs. Request ID: 85424da9-478d-4d03-b67c-e977a59b66b6",
+              "code": 404
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "GPT-5.2 Codex",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "ac270285-e317-436b-b4c3-2424ab6fdc28",
+      "role": "copilot",
+      "timestamp": "2026-08-30T05:02:45.919982500Z"
+    },
+    {
+      "message": {
+        "text": "hi"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "o4-mini",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "052442ca-6e04-4cf6-b0af-69e3fdf0d876",
+      "role": "user",
+      "timestamp": "2026-08-30T05:03:05.246627400Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Sorry, an error occurred while generating a response. Details: unhandled status from server: 400 {\n  \"error\": {\n    \"message\": \"Unsupported value: \u0027temperature\u0027 does not support 0 with this model. Only the default (1) value is supported.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": \"temperature\",\n    \"c... Read more from logs. Request ID: 38f044b3-e5b7-415f-95f0-5268c4a3e2a5",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "o4-mini",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "229f68a8-f3cd-4308-8d79-7da51e568f81",
+      "role": "copilot",
+      "timestamp": "2026-08-30T05:03:05.300014100Z"
+    },
+    {
+      "message": {
+        "text": "hi"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "cb88926f-ef8d-477a-b790-3eb455de6b56",
+      "role": "user",
+      "timestamp": "2026-08-30T05:03:20.155618100Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Haiku 4.5",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "c8383ed4-fc88-44f9-b804-fc6e15da79f7",
+      "role": "copilot",
+      "timestamp": "2026-08-30T05:03:20.215706300Z"
+    }
+  ],
+  "creationDate": "2026-08-30T04:56:55.365793400Z",
+  "lastMessageDate": "2026-08-30T05:03:21.295476900Z"
+}

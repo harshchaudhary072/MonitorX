@@ -1,0 +1,5 @@
+package com.monitorx.authService.service;
+
+public class AuthService {
+
+}
